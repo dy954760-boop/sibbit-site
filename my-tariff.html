@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой тариф — Сибирский Бит</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="https://provayder.net/content/img_cache/set_350x110/providers/ed50f04dd88d1cb866942515e35576ca.png" alt="Сибирский Бит" class="logo-img">
+            </a>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Для дома</a>
+                <a href="tariffs.html" class="nav-link">Тарифы</a>
+                <a href="about.html" class="nav-link">О компании</a>
+                <a href="connection.html" class="nav-link">Подключение</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="cabinet.html" class="nav-link active">Личный кабинет</a>
+            </nav>
+            <a href="connection.html" class="btn btn-primary header-btn">Подключиться</a>
+        </div>
+    </header>
+    <section class="cabinet-page">
+        <div class="container">
+            <h1 class="page-title">Мой <span>тариф</span></h1>
+            <p class="page-subtitle">Информация о вашем текущем тарифе и дополнительных услугах</p>
+            <div class="cabinet-grid">
+                <aside class="cabinet-sidebar">
+                    <div class="user-info">
+                        <div class="user-avatar">👤</div>
+                        <div class="user-name">Иван Петров</div>
+                        <div class="user-phone">+7 (913) 123-45-67</div>
+                    </div>
+                    <nav class="sidebar-nav">
+                        <a href="cabinet.html" class="sidebar-link">📊 Обзор</a>
+                        <a href="payment.html" class="sidebar-link">💳 Оплата</a>
+                        <a href="my-tariff.html" class="sidebar-link active">📦 Мой тариф</a>
+                        <a href="support.html" class="sidebar-link">🎧 Поддержка</a>
+                        <a href="logout.html" class="sidebar-link">🚪 Выйти</a>
+                    </nav>
+                </aside>
+                <div class="cabinet-content">
+                    <div class="card">
+                        <h2 class="card-title">Текущий тариф</h2>
+                        <div class="current-tariff">
+                            <div>
+                                <div class="tariff-name">Оптимальный</div>
+                                <div class="tariff-detail">До 300 Мбит/с • 120 ТВ-каналов • Wi-Fi роутер в подарок</div>
+                            </div>
+                            <div class="tariff-price">690 ₽<span>/мес</span></div>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Статус</span>
+                            <span class="detail-value" style="color: #16A34A;">✅ Активен</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Дата следующего списания</span>
+                            <span class="detail-value">01.08.2026</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Подключённые опции</span>
+                            <span class="detail-value">Видеонаблюдение (архив 7 дней)</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h2 class="card-title">Сменить тариф</h2>
+                        <div class="options-grid">
+                            <div class="option-card">
+                                <div class="option-icon">🥉</div>
+                                <div class="option-name">Стартовый</div>
+                                <div class="option-desc">До 100 Мбит/с, 50 ТВ-каналов</div>
+                                <a href="tariffs.html" class="btn btn-outline option-btn">Перейти</a>
+                            </div>
+                            <div class="option-card" style="border-color: var(--primary); background: #FFF1EB;">
+                                <div class="option-icon">🥇</div>
+                                <div class="option-name">Оптимальный</div>
+                                <div class="option-desc">До 300 Мбит/с, 120 ТВ-каналов</div>
+                                <span class="option-desc" style="color: var(--primary); font-weight: 600;">Текущий</span>
+                            </div>
+                            <div class="option-card">
+                                <div class="option-icon">💎</div>
+                                <div class="option-name">Премиум</div>
+                                <div class="option-desc">До 500 Мбит/с, 180 ТВ-каналов</div>
+                                <a href="tariffs.html" class="btn btn-outline option-btn">Перейти</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h2 class="card-title">Дополнительные услуги</h2>
+                        <div class="options-grid">
+                            <div class="option-card">
+                                <div class="option-icon">📺</div>
+                                <div class="option-name">Онлайн-кинотеатр</div>
+                                <div class="option-desc">Доступ к фильмам и сериалам</div>
+                                <a href="#" class="btn btn-outline option-btn">Подключить</a>
+                            </div>
+                            <div class="option-card">
+                                <div class="option-icon">🛡️</div>
+                                <div class="option-name">Антивирус</div>
+                                <div class="option-desc">Защита для всех устройств</div>
+                                <a href="#" class="btn btn-outline option-btn">Подключить</a>
+                            </div>
+                            <div class="option-card">
+                                <div class="option-icon">🌐</div>
+                                <div class="option-name">Статический IP</div>
+                                <div class="option-desc">Для удалённого доступа</div>
+                                <a href="#" class="btn btn-outline option-btn">Подключить</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="https://provayder.net/content/img_cache/set_350x110/providers/ed50f04dd88d1cb866942515e35576ca.png" alt="Сибирский Бит" class="logo-img">
+                    </div>
+                    <p>Интернет и ТВ для комфортной жизни в Новосибирске и области.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Услуги</h4>
+                    <a href="tariffs.html">Тарифы</a>
+                    <a href="about.html">О компании</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Помощь</h4>
+                    <a href="connection.html">Подключение</a>
+                    <a href="faq.html">FAQ</a>
+                </div>
+                <div class="footer-contacts">
+                    <h4>Контакты</h4>
+                    <p>8 800 555-55-55</p>
+                    <p>support@sibbit.ru</p>
+                    <p>г. Новосибирск, ул. Большевистская, д. 24</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 «Сибирский Бит». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
